@@ -6,6 +6,7 @@ Git clone or download this repo. After that you may view on localhost and set it
 <ul>
 <li>HTML5 Semantic</li>
 <li>CSS 3</li>
+<li>Mobile-Responsive</li>
 </ul><br><br>
 ##Problems<br><br>
 <p>Q: Oh no, my sections/navs/whatever I'm floating rightwards are backwards?</p>
